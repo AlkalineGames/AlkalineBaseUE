@@ -25,7 +25,7 @@ public class AlkUemChar : ModuleRules
       "VRExpansionPlugin"
     });
     RuntimeDependencies.Add(
-      PluginDirectory + "/Source/aboa/alkchar.aboa");
+      PluginDirectory + "/Source/aboa/*.aboa");
     //OptimizeCode = CodeOptimization.Never;
       // ^ !!! uncomment to debug local vars that get optimized away
   }
