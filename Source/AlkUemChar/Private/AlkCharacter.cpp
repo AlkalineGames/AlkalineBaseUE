@@ -768,6 +768,8 @@ void AAlkCharacter::completeConstruction(int const inOptions) {
 
 void AAlkCharacter::PostInitializeComponents() {
   Super::PostInitializeComponents();
+  if (this->IsHidden())
+    return;
   auto results = runCachedAboaUeCodeAtPath(
     codeFilePath("alkchar.aboa"), "alkchar-init",
     makeAboaUeDataDict({
